@@ -1,6 +1,6 @@
 #input validation
 #Name = string only letters
-#Age = int only a posittive number 
+#Age = int only a positive number 
 
 
 
